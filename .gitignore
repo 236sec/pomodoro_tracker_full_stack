@@ -1,0 +1,27 @@
+# Rust
+backend/target/
+
+# Node
+node_modules/
+
+# Next.js
+frontend-web/.next/
+
+# Flutter
+frontend-mobile/.dart_tool/
+frontend-mobile/build/
+frontend-mobile/.packages
+frontend-mobile/.pub/
+
+# IDE
+.idea/
+.vscode/
+*.sw[nop]
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db

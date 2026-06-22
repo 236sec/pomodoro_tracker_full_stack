@@ -1,0 +1,27 @@
+name: pomodoro_tracker
+description: A pomodoro tracker mobile app
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+  flutter_secure_storage: ^9.2.4
+  url_launcher: ^6.3.1
+  flutter_local_notifications: ^18.0.1
+  http: ^1.3.0
+  app_links: ^6.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
